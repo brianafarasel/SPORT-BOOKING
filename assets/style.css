@@ -1,0 +1,260 @@
+/* GLOBAL */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a,
+        #0f766e
+    );
+    background-attachment:fixed;
+    color:white;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        180deg,
+        #0f172a,
+        #1e293b,
+        #0f172a
+    );
+
+    box-shadow:
+    5px 0px 20px rgba(0,0,0,0.4);
+}
+
+.logo{
+    color:#00e676;
+    font-weight:bold;
+    text-align:center;
+    padding:20px 10px;
+    font-size:28px;
+}
+
+.sidebar a{
+    display:block;
+    color:rgb(255, 255, 255);
+    padding:15px;
+    text-decoration:none;
+    margin:5px 10px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.sidebar a:hover{
+    background:#00e676;
+    color:black;
+}
+
+/* CONTENT */
+
+.content{
+    min-height:100vh;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(10px);
+
+    padding:30px;
+}
+
+.dashboard-title{
+    color:rgb(255, 255, 255);
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+/* WELCOME */
+
+.welcome{
+    background:linear-gradient(
+        135deg,
+        #00c853,
+        #1565c0
+    );
+
+    color:white;
+    padding:25px;
+    border-radius:20px;
+    margin-bottom:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+/* CARD */
+
+.card-box{
+    border:none;
+    border-radius:20px;
+    color:rgb(255, 1, 1);
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.25);
+}
+
+.card-box .card-body{
+    padding:25px;
+}
+
+.card-box h2{
+    color:white;
+    font-size:40px;
+    font-weight:bold;
+}
+
+.card-box h5{
+    color:white;
+}
+
+.card-pelanggan{
+    background:linear-gradient(135deg,#2979ff,#1565c0);
+}
+
+.card-lapangan{
+    background:linear-gradient(135deg,#00c853,#2e7d32);
+}
+
+.card-reservasi{
+    background:linear-gradient(135deg,#ff9800,#ef6c00);
+}
+
+.card-pembayaran{
+    background:linear-gradient(135deg,#ff1744,#c62828);
+}
+
+/* TABLE */
+
+.table-container{
+    background:#ffffff;
+    padding:20px;
+    border-radius:15px;
+    margin-top:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+.table{
+    color:#000 !important;
+    background:#fff;
+}
+
+.table th{
+    background:#0d6efd;
+    color:white;
+}
+
+.table td{
+    color:black;
+}
+
+.table{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.table thead th{
+    background:#1565c0 !important;
+    color:white !important;
+}
+
+.table td{
+    vertical-align:middle;
+}
+
+/* BUTTON */
+
+.btn{
+    border-radius:10px;
+    font-weight:600;
+}
+
+.btn-primary{
+    background:#1565c0;
+    border:none;
+}
+
+.btn-success{
+    background:#00c853;
+    border:none;
+}
+
+.btn-warning{
+    border:none;
+}
+
+.btn-danger{
+    border:none;
+}
+
+/* LOGIN REGISTER */
+
+.auth-card{
+    border:none;
+    border-radius:25px;
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.3);
+}
+
+.crud-card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    margin-top:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.crud-title{
+    color:#ffffff;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.form-card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.form-title{
+    color:#1565c0;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.form-control,
+.form-select,
+select{
+    color:#000 !important;
+    background:#fff !important;
+}
+
+select option{
+    color:#000 !important;
+    background:#fff !important;
+}
+
+label{
+    font-weight:600;
+    margin-bottom:5px;
+}
+
+.btn-kembali{
+    background:#6c757d;
+    color:white;
+}
+
+.container{
+    max-width:1400px;
+}
